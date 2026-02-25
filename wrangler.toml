@@ -1,0 +1,20 @@
+name = "testing-chat"
+main = "index.ts"
+compatibility_date = "2025-02-25"
+compatibility_flags = ["nodejs_compat"]
+# account_id is set via CLOUDFLARE_ACCOUNT_ID environment variable
+
+[ai]
+binding = "AI"
+
+[vars]
+# Set secrets via: wrangler secret put SLACK_BOT_TOKEN
+# Set secrets via: wrangler secret put SLACK_SIGNING_SECRET
+
+[[durable_objects.bindings]]
+name = "CHAT_STATE"
+class_name = "ChatStateObject"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatStateObject"]

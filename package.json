@@ -1,0 +1,21 @@
+{
+  "name": "testing-chat",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.4",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@chat-adapter/slack": "^4.14.0",
+    "@chat-adapter/state-memory": "^4.14.0",
+    "ai": "^6.0.99",
+    "ai-sdk-provider-claude-code": "^3.4.2",
+    "chat": "^4.14.0",
+    "workers-ai-provider": "^3.1.2"
+  }
+}

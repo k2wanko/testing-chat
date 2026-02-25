@@ -1,0 +1,8 @@
+node_modules/
+dist/
+
+# Cloudflare wrangler
+.wrangler/
+
+# Local secrets (never commit real credentials)
+.dev.vars
